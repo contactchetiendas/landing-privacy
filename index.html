@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Política de Privacidad - Che Tiendas</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #f5f5f5 0%, #e8e8e8 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 16px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+            overflow: hidden;
+            border: 1px solid #e0e0e0;
+        }
+        
+        .header {
+            background: linear-gradient(to right, #2c3e50, #4a6572);
+            color: white;
+            padding: 40px 30px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+            letter-spacing: -0.5px;
+        }
+        
+        .header .subtitle {
+            font-size: 1.1rem;
+            opacity: 0.9;
+            font-weight: 300;
+        }
+        
+        .content {
+            padding: 40px;
+        }
+        
+        .last-updated {
+            background: #f8f9fa;
+            padding: 15px 20px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            border-left: 4px solid #6c757d;
+            font-size: 0.95rem;
+            color: #495057;
+        }
+        
+        .last-updated strong {
+            color: #2c3e50;
+        }
+        
+        .policy-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+        
+        .policy-item {
+            background: #f8f9fa;
+            padding: 25px;
+            border-radius: 12px;
+            transition: all 0.3s ease;
+            border: 1px solid #e9ecef;
+        }
+        
+        .policy-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+            background: #f1f3f4;
+        }
+        
+        .policy-item h3 {
+            color: #2c3e50;
+            font-size: 1.2rem;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #dee2e6;
+            font-weight: 600;
+        }
+        
+        .policy-item p {
+            color: #495057;
+            font-size: 1rem;
+            line-height: 1.7;
+        }
+        
+        .highlight {
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            padding: 30px;
+            border-radius: 12px;
+            margin: 40px 0;
+            border-left: 5px solid #6c757d;
+        }
+        
+        .highlight h3 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+            font-size: 1.3rem;
+        }
+        
+        .highlight p {
+            color: #495057;
+            font-size: 1.05rem;
+        }
+        
+        .contact-info {
+            background: linear-gradient(to right, #f8f9fa, #e9ecef);
+            padding: 25px;
+            border-radius: 12px;
+            margin-top: 40px;
+            text-align: center;
+            border-top: 3px solid #6c757d;
+        }
+        
+        .contact-info h3 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+            font-size: 1.3rem;
+        }
+        
+        .email-link {
+            display: inline-block;
+            background: #6c757d;
+            color: white;
+            padding: 12px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            margin-top: 10px;
+            font-size: 1.1rem;
+        }
+        
+        .email-link:hover {
+            background: #5a6268;
+            transform: scale(1.05);
+        }
+        
+        .footer {
+            background: #2c3e50;
+            color: #adb5bd;
+            padding: 25px;
+            text-align: center;
+            font-size: 0.9rem;
+            border-top: 1px solid #495057;
+        }
+        
+        .back-link {
+            display: inline-block;
+            margin-top: 20px;
+            color: #6c757d;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s ease;
+            font-size: 1rem;
+        }
+        
+        .back-link:hover {
+            color: #2c3e50;
+            text-decoration: underline;
+        }
+        
+        @media (max-width: 768px) {
+            .header {
+                padding: 30px 20px;
+            }
+            
+            .header h1 {
+                font-size: 2rem;
+            }
+            
+            .content {
+                padding: 25px;
+            }
+            
+            .policy-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            body {
+                padding: 10px;
+            }
+            
+            .header {
+                padding: 25px 15px;
+            }
+            
+            .content {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>Política de Privacidad</h1>
+            <div class="subtitle">Transparencia y protección de tus datos</div>
+        </header>
+        
+        <div class="content">
+            <div class="last-updated">
+                <strong>Última actualización:</strong> <span id="current-date"></span>
+            </div>
+            
+            <div class="highlight">
+                <h3>Nuestro Compromiso</h3>
+                <p>En Che Tiendas valoramos tu privacidad y nos comprometemos a proteger tus datos personales. Esta política explica cómo recopilamos, usamos y protegemos tu información.</p>
+            </div>
+            
+            <div class="policy-grid">
+                <div class="policy-item">
+                    <h3>📋 Información Básica</h3>
+                    <p><strong>Nombre del Servicio:</strong> Che Tiendas</p>
+                    <p><strong>Tipo de Servicio:</strong> Plataforma de comercio electrónico</p>
+                </div>
+                
+                <div class="policy-item">
+                    <h3>📥 Datos que Recopilamos</h3>
+                    <p>• Dirección de correo electrónico</p>
+                    <p>• Nombre completo</p>
+                    <p>• Información de registro y autenticación</p>
+                </div>
+                
+                <div class="policy-item">
+                    <h3>🎯 Finalidad del Tratamiento</h3>
+                    <p>Utilizamos tus datos exclusivamente para:</p>
+                    <p>• Autenticación mediante Google OAuth</p>
+                    <p>• Gestión de tu cuenta de usuario</p>
+                    <p>• Personalización de tu experiencia</p>
+                </div>
+                
+                <div class="policy-item">
+                    <h3>🔒 Protección de Datos</h3>
+                    <p>• No compartimos datos con terceros</p>
+                    <p>• Implementamos medidas de seguridad</p>
+                    <p>• Cumplimos con normativas de protección</p>
+                </div>
+                
+                <div class="policy-item">
+                    <h3>🍪 Uso de Cookies</h3>
+                    <p>Empleamos cookies de sesión para:</p>
+                    <p>• Mantener tu sesión activa</p>
+                    <p>• Mejorar la seguridad</p>
+                    <p>• Optimizar el rendimiento</p>
+                </div>
+                
+                <div class="policy-item">
+                    <h3>🗑️ Derechos del Usuario</h3>
+                    <p>Tienes derecho a:</p>
+                    <p>• Acceder a tus datos</p>
+                    <p>• Rectificar información</p>
+                    <p>• Solicitar eliminación de datos</p>
+                </div>
+            </div>
+            
+            <div class="contact-info">
+                <h3>📬 Contacto y Ejercicio de Derechos</h3>
+                <p>Para ejercer tus derechos sobre protección de datos o realizar consultas:</p>
+                <a href="mailto:contacto@chetiendas.com.ar" class="email-link">contacto@chetiendas.com.ar</a>
+                <p style="margin-top: 15px; color: #6c757d;">Responderemos en un plazo máximo de 30 días hábiles.</p>
+            </div>
+            
+            <a href="https://chetiendas.com.ar" class="back-link">← Volver al sitio principal</a>
+        </div>
+        
+        <footer class="footer">
+            <p>© <span id="current-year"></span> Che Tiendas. Todos los derechos reservados.</p>
+            <p>Esta política puede actualizarse periódicamente. Te notificaremos sobre cambios significativos.</p>
+        </footer>
+    </div>
+
+    <script>
+        // Fecha actual para "Última actualización"
+        const now = new Date();
+        const options = { year: 'numeric', month: 'long', day: 'numeric' };
+        document.getElementById('current-date').textContent = now.toLocaleDateString('es-ES', options);
+        
+        // Año actual para el footer
+        document.getElementById('current-year').textContent = now.getFullYear();
+        
+        // Efecto sutil al cargar los items
+        document.addEventListener('DOMContentLoaded', function() {
+            const items = document.querySelectorAll('.policy-item');
+            items.forEach((item, index) => {
+                item.style.opacity = '0';
+                item.style.transform = 'translateY(20px)';
+                
+                setTimeout(() => {
+                    item.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+                    item.style.opacity = '1';
+                    item.style.transform = 'translateY(0)';
+                }, 100 * index);
+            });
+        });
+    </script>
+</body>
+</html>
